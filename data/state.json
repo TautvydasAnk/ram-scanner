@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-29T15:46:21.092Z",
+  "scannedAt": "2026-11-29T17:01:21.298Z",
   "products": {
     "1": {
       "id": "1",
@@ -2003,7 +2003,6 @@
     }
   },
   "guard": {
-    "anomalyStreak": 0,
-    "failStreak": 2
+    "anomalyStreak": 0
   }
 }
