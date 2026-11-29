@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-28T17:16:21.987Z",
+  "scannedAt": "2026-11-29T05:01:23.549Z",
   "products": {
     "POK10468101": {
       "id": "POK10468101",
@@ -78,6 +78,14 @@
       "name": "POKEMON TCG Kolekcinės kortelės ME06 Delta Reign Booster",
       "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-me06-delta-reign-booster-pok10446101",
       "price": 9.99,
+      "currency": "EUR",
+      "status": "InStock"
+    },
+    "POK10448101": {
+      "id": "POK10448101",
+      "name": "POKEMON Kolekcinės kortelės „30th Celebration\" Ultra Premium Collection A Speical Day Filled with Friends!",
+      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-ultra-premium-collection-a-speical-day-filled-with-friends-pok10448101",
+      "price": 324.99,
       "currency": "EUR",
       "status": "InStock"
     },
@@ -248,14 +256,6 @@
       "price": 8.99,
       "currency": "EUR",
       "status": "OutOfStock"
-    },
-    "POK10448101": {
-      "id": "POK10448101",
-      "name": "POKEMON Kolekcinės kortelės „30th Celebration\" Ultra Premium Collection  A Speical Day Filled with Friends!",
-      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-ultra-premium-collection-a-speical-day-filled-with-friends-pok10448101",
-      "price": 324.99,
-      "currency": "EUR",
-      "status": "InStock"
     },
     "POK10447101": {
       "id": "POK10447101",
