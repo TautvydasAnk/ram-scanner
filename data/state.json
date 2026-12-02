@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-02T19:31:20.636Z",
+  "scannedAt": "2026-12-02T19:46:23.565Z",
   "products": {
     "1": {
       "id": "1",
@@ -176,7 +176,7 @@
       "name": "Pokémon TCG: Mega Heroes Mini Tin Display (10 Mini Tins)",
       "url": "https://www.ramcards.ro/en/sealed-products/pokémon-tcg-mega-heroes-mini-tin-display-10-mini-tins.html",
       "sku": "MEG01",
-      "price": 168.43,
+      "price": 168.56,
       "currency": "EUR",
       "status": "OutOfStock",
       "image": "https://gomagcdn.ro/domains3/ramcards.ro/files/product/medium/pokemon-tcg-mega-heroes-mini-tin-display-10-mini-tins-858576.jpg"
@@ -206,7 +206,7 @@
       "name": "Pokémon TCG: Mega Evolution Elite Trainer Box [Mega Lucario]",
       "url": "https://www.ramcards.ro/en/sealed-products/pokémon-tcg-mega-evolution-elite-trainer-box-mega-lucario.html",
       "sku": "MEG02",
-      "price": 84.22,
+      "price": 84.28,
       "currency": "EUR",
       "status": "OutOfStock",
       "image": "https://gomagcdn.ro/domains3/ramcards.ro/files/product/medium/pokemon-tcg-mega-evolution-elite-trainer-box-mega-lucario-431279.jpg"
@@ -216,7 +216,7 @@
       "name": "Pokémon TCG: Mega Evolution Elite Trainer Box [Mega Gardevoir]",
       "url": "https://www.ramcards.ro/en/sealed-products/pokémon-tcg-mega-evolution-elite-trainer-box-mega-gardevoir.html",
       "sku": "MEG03",
-      "price": 84.22,
+      "price": 84.28,
       "currency": "EUR",
       "status": "OutOfStock",
       "image": "https://gomagcdn.ro/domains3/ramcards.ro/files/product/medium/pokemon-tcg-mega-evolution-elite-trainer-box-mega-gardevoir-684166.jpg"
@@ -336,7 +336,7 @@
       "name": "Pokémon TCG: Mega Evolution Build & Battle Box",
       "url": "https://www.ramcards.ro/en/sealed-products/pokémon-tcg-mega-evolution-build-battle-box.html",
       "sku": "MEG04",
-      "price": 46.79,
+      "price": 46.82,
       "currency": "EUR",
       "status": "OutOfStock",
       "image": "https://gomagcdn.ro/domains3/ramcards.ro/files/product/medium/pokemon-tcg-mega-evolution-build-battle-box-388452.jpg"
@@ -476,7 +476,7 @@
       "name": "Pokémon TCG: Mega Lucario ex Premium Figure Collection",
       "url": "https://www.ramcards.ro/en/sealed-products/pokémon-tcg-mega-lucario-ex-premium-figure-collection.html",
       "sku": "MEG05",
-      "price": 65.5,
+      "price": 65.55,
       "currency": "EUR",
       "status": "OutOfStock",
       "image": "https://gomagcdn.ro/domains3/ramcards.ro/files/product/medium/pokemon-tcg-mega-lucario-ex-premium-figure-collection-930680.webp"
@@ -536,7 +536,7 @@
       "name": "Pokémon TCG: Mega Latias ex Box",
       "url": "https://www.ramcards.ro/en/sealed-products/pokémon-tcg-mega-latias-ex-box.html",
       "sku": "MEG06",
-      "price": 32.75,
+      "price": 32.78,
       "currency": "EUR",
       "status": "OutOfStock",
       "image": "https://gomagcdn.ro/domains3/ramcards.ro/files/product/medium/pokemon-tcg-mega-latias-ex-box-021049.jpg"
@@ -576,7 +576,7 @@
       "name": "Pokémon TCG: Mega Evolution 3 Pack Blister [Psyduck]",
       "url": "https://www.ramcards.ro/en/sealed-products/pokémon-tcg-mega-evolution-3-pack-blister-psyduck.html",
       "sku": "MEG07",
-      "price": 28.07,
+      "price": 28.09,
       "currency": "EUR",
       "status": "OutOfStock",
       "image": "https://gomagcdn.ro/domains3/ramcards.ro/files/product/medium/pokemon-tcg-mega-evolution-3-pack-blister-psyduck-224471.jpg"
@@ -586,7 +586,7 @@
       "name": "Pokémon TCG: Mega Evolution 3 Pack Blister [Golduck]",
       "url": "https://www.ramcards.ro/en/sealed-products/pokémon-tcg-mega-evolution-3-pack-blister-golduck.html",
       "sku": "MEG08",
-      "price": 23.39,
+      "price": 23.41,
       "currency": "EUR",
       "status": "OutOfStock",
       "image": "https://gomagcdn.ro/domains3/ramcards.ro/files/product/medium/pokemon-tcg-mega-evolution-3-pack-blister-golduck-512904.jpg"
@@ -1836,7 +1836,7 @@
       "name": "Pokemon TCG: 30th Celebration - Figure Collection [Mew]",
       "url": "https://www.ramcards.ro/en/sealed-products/pokemon-tcg-30th-celebration-figure-collection-mew.html",
       "sku": "PCI10452",
-      "price": 65.5,
+      "price": 65.55,
       "currency": "EUR",
       "status": "OutOfStock",
       "image": "https://gomagcdn.ro/domains3/ramcards.ro/files/product/medium/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-copie-146220.png"
@@ -1846,7 +1846,7 @@
       "name": "Pokemon TCG: 30th Celebration - Figure Collection [Mewtwo]",
       "url": "https://www.ramcards.ro/en/sealed-products/pokemon-tcg-30th-celebration-figure-collection-mewtwo.html",
       "sku": "PCI10452-02",
-      "price": 46.6,
+      "price": 46.63,
       "currency": "EUR",
       "status": "OutOfStock",
       "image": "https://gomagcdn.ro/domains3/ramcards.ro/files/product/medium/pokemon-tcg-30th-celebration-figure-collection-mew-copie-317431.png"
