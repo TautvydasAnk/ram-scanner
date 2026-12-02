@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-01T19:01:19.165Z",
+  "scannedAt": "2026-12-02T09:46:21.824Z",
   "products": {
     "1": {
       "id": "1",
@@ -1898,7 +1898,7 @@
       "sku": "POKEMON-CHINESE-07-8994",
       "price": 56.14,
       "currency": "EUR",
-      "status": "PreOrder",
+      "status": "InStock",
       "image": "https://gomagcdn.ro/domains3/ramcards.ro/files/product/medium/pokemon-tcg-gem-pack-vol-6-chinese-booster-box-18-packs-copie-342292.png"
     },
     "4181": {
