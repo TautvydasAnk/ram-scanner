@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-03T14:31:23.400Z",
+  "scannedAt": "2026-12-03T15:46:30.469Z",
   "products": {
     "1": {
       "id": "1",
@@ -1894,7 +1894,7 @@
     "4175": {
       "id": "4175",
       "name": "Pokemon TCG: Gem Pack Vol. 7 Chinese Booster Box (18 Packs)",
-      "url": "https://www.ramcards.ro/en/preorders/pokemon-tcg-gem-pack-vol-7-chinese-booster-box-18-packs.html",
+      "url": "https://www.ramcards.ro/en/sealed-products/pokemon-tcg-gem-pack-vol-7-chinese-booster-box-18-packs.html",
       "sku": "POKEMON-CHINESE-08-9783",
       "price": 74.91,
       "currency": "EUR",
@@ -2003,7 +2003,6 @@
     }
   },
   "guard": {
-    "anomalyStreak": 0,
-    "failStreak": 3
+    "anomalyStreak": 0
   }
 }
