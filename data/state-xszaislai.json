@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-10T14:01:23.516Z",
+  "scannedAt": "2026-12-12T07:16:24.224Z",
   "products": {
     "POK10468101": {
       "id": "POK10468101",
@@ -323,7 +323,6 @@
     }
   },
   "guard": {
-    "anomalyStreak": 0,
-    "failStreak": 1
+    "anomalyStreak": 0
   }
 }
