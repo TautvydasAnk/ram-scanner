@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-14T15:16:23.884Z",
+  "scannedAt": "2026-12-14T16:16:21.586Z",
   "products": {
     "POK10468101": {
       "id": "POK10468101",
@@ -278,6 +278,22 @@
       "name": "POKEMON Kolekcinės kortelės „30th Celebration“",
       "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-pok10451101",
       "price": 80.99,
+      "currency": "EUR",
+      "status": "InStock"
+    },
+    "POK10450101": {
+      "id": "POK10450101",
+      "name": "POKEMON Kolekcinės kortelės „30th Celebration\" Binder Collection",
+      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-binder-collection-pok10450101",
+      "price": 99.99,
+      "currency": "EUR",
+      "status": "InStock"
+    },
+    "POK10666102": {
+      "id": "POK10666102",
+      "name": "POKEMON Kolekcinės kortelės „30th Celebration\" 2-Pack Blister Collection",
+      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-2-pack-blister-collection-pok10666102",
+      "price": 24.99,
       "currency": "EUR",
       "status": "InStock"
     },
