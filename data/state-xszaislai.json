@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-20T13:16:26.507Z",
+  "scannedAt": "2026-12-23T19:16:37.224Z",
   "products": {
     "POK10468101": {
       "id": "POK10468101",
@@ -246,14 +246,6 @@
       "name": "POKEMON TCG MEGA EVOLUTION Kolekcinės kortelės Checklane",
       "url": "https://www.xszaislai.lt/pokemon-tcg-mega-evolution-kolekcines-korteles-checklane-pok10421103",
       "price": 10.99,
-      "currency": "EUR",
-      "status": "OutOfStock"
-    },
-    "POK10378108": {
-      "id": "POK10378108",
-      "name": "POKEMON TCG MEGA EVOLUTION Kolekcinės kortelės Blister",
-      "url": "https://www.xszaislai.lt/pokemon-tcg-mega-evolution-kolekcines-korteles-blister-pok10378108",
-      "price": 9.99,
       "currency": "EUR",
       "status": "OutOfStock"
     },
