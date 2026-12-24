@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-23T19:16:37.224Z",
+  "scannedAt": "2026-12-24T05:01:29.352Z",
   "products": {
     "POK10468101": {
       "id": "POK10468101",
@@ -86,14 +86,6 @@
       "name": "POKEMON Kolekcinės kortelės First Partner Collection Box 3",
       "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-first-partner-collection-box-3-pok10410101",
       "price": 39.99,
-      "currency": "EUR",
-      "status": "InStock"
-    },
-    "POK10449101": {
-      "id": "POK10449101",
-      "name": "POKEMON Kolekcinės kortelės \"30th Celebration\" Tech Sticker Collection",
-      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-tech-sticker-collection-pok10449101",
-      "price": 36.99,
       "currency": "EUR",
       "status": "InStock"
     },
@@ -206,6 +198,14 @@
       "name": "POKEMON TCG Kolekcinės kortelės DECK CHAMP WORLD",
       "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-deck-champ-world-pok10362101",
       "price": 44.99,
+      "currency": "EUR",
+      "status": "OutOfStock"
+    },
+    "POK10449101": {
+      "id": "POK10449101",
+      "name": "POKEMON Kolekcinės kortelės \"30th Celebration\" Tech Sticker Collection",
+      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-tech-sticker-collection-pok10449101",
+      "price": 36.99,
       "currency": "EUR",
       "status": "OutOfStock"
     },
