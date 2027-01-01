@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-31T05:01:24.795Z",
+  "scannedAt": "2027-01-01T05:01:20.567Z",
   "products": {
     "POK10468101": {
       "id": "POK10468101",
@@ -9,19 +9,27 @@
       "currency": "EUR",
       "status": "InStock"
     },
+    "POK10680101": {
+      "id": "POK10680101",
+      "name": "POKEMON TCG Kolekcinės kortelės Enhanced 2-pack October 26’",
+      "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-enhanced-2-pack-october-26-pok10680101",
+      "price": 25.99,
+      "currency": "EUR",
+      "status": "InStock"
+    },
+    "POK10446101": {
+      "id": "POK10446101",
+      "name": "POKEMON TCG Kolekcinės kortelės ME06 Delta Reign Booster",
+      "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-me06-delta-reign-booster-pok10446101",
+      "price": 9.99,
+      "currency": "EUR",
+      "status": "InStock"
+    },
     "POK10450101": {
       "id": "POK10450101",
       "name": "POKEMON Kolekcinės kortelės „30th Celebration\" Binder Collection",
       "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-binder-collection-pok10450101",
       "price": 99.99,
-      "currency": "EUR",
-      "status": "InStock"
-    },
-    "POK10411101": {
-      "id": "POK10411101",
-      "name": "POKEMON Kolekcinės kortelės Tin Fall EX",
-      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-tin-fall-ex-pok10411101",
-      "price": 47.99,
       "currency": "EUR",
       "status": "InStock"
     },
@@ -57,19 +65,19 @@
       "currency": "EUR",
       "status": "InStock"
     },
+    "POK10411101": {
+      "id": "POK10411101",
+      "name": "POKEMON Kolekcinės kortelės Tin Fall EX",
+      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-tin-fall-ex-pok10411101",
+      "price": 47.99,
+      "currency": "EUR",
+      "status": "InStock"
+    },
     "POK10466101": {
       "id": "POK10466101",
       "name": "POKEMON Kolekcinės kortelės „30th Celebration\" EX Tin",
       "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-ex-tin-pok10466101",
       "price": 47.99,
-      "currency": "EUR",
-      "status": "InStock"
-    },
-    "POK10680101": {
-      "id": "POK10680101",
-      "name": "POKEMON TCG Kolekcinės kortelės Enhanced 2-pack October 26’",
-      "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-enhanced-2-pack-october-26-pok10680101",
-      "price": 25.99,
       "currency": "EUR",
       "status": "InStock"
     },
@@ -81,11 +89,11 @@
       "currency": "EUR",
       "status": "InStock"
     },
-    "POK10446101": {
-      "id": "POK10446101",
-      "name": "POKEMON TCG Kolekcinės kortelės ME06 Delta Reign Booster",
-      "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-me06-delta-reign-booster-pok10446101",
-      "price": 9.99,
+    "POK10438101": {
+      "id": "POK10438101",
+      "name": "POKEMON TCG Kolekcinės kortelės ME06 Delta Reign Elite Trainer Box",
+      "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-me06-delta-reign-elite-trainer-box-pok10438101",
+      "price": 109.99,
       "currency": "EUR",
       "status": "InStock"
     },
@@ -97,27 +105,11 @@
       "currency": "EUR",
       "status": "InStock"
     },
-    "POK10438101": {
-      "id": "POK10438101",
-      "name": "POKEMON TCG Kolekcinės kortelės ME06 Delta Reign Elite Trainer Box",
-      "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-me06-delta-reign-elite-trainer-box-pok10438101",
-      "price": 109.99,
-      "currency": "EUR",
-      "status": "InStock"
-    },
     "POK10440101": {
       "id": "POK10440101",
       "name": "POKEMON TCG Kolekcinės kortelės ME06 Delta Reign 3-Pack",
       "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-me06-delta-reign-3-pack-pok10440101",
       "price": 29.99,
-      "currency": "EUR",
-      "status": "InStock"
-    },
-    "POK10465101": {
-      "id": "POK10465101",
-      "name": "POKEMON Kolekcinės kortelės „30th Celebration“, mini skardinė",
-      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-mini-skardine-pok10465101",
-      "price": 25.99,
       "currency": "EUR",
       "status": "InStock"
     },
@@ -129,11 +121,43 @@
       "currency": "EUR",
       "status": "OutOfStock"
     },
+    "POK10469101": {
+      "id": "POK10469101",
+      "name": "POKEMON Kolekcinės kortelės „30th Celebration\" Display Collection",
+      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-display-collection-pok10469101",
+      "price": 89.99,
+      "currency": "EUR",
+      "status": "OutOfStock"
+    },
+    "POK10389101": {
+      "id": "POK10389101",
+      "name": "POKEMON Kolekcinės kortelės TIN SUMMER EX",
+      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-tin-summer-ex-pok10389101",
+      "price": 47.99,
+      "currency": "EUR",
+      "status": "OutOfStock"
+    },
+    "POK10421103": {
+      "id": "POK10421103",
+      "name": "POKEMON TCG MEGA EVOLUTION Kolekcinės kortelės Checklane",
+      "url": "https://www.xszaislai.lt/pokemon-tcg-mega-evolution-kolekcines-korteles-checklane-pok10421103",
+      "price": 10.99,
+      "currency": "EUR",
+      "status": "OutOfStock"
+    },
     "POK10416101": {
       "id": "POK10416101",
       "name": "POKEMON TCG MEGA EVOLUTION Kolekcinės kortelės Elite Trainer Box",
       "url": "https://www.xszaislai.lt/pokemon-tcg-mega-evolution-kolekcines-korteles-elite-trainer-box-pok10416101",
       "price": 99.99,
+      "currency": "EUR",
+      "status": "OutOfStock"
+    },
+    "POK10360101": {
+      "id": "POK10360101",
+      "name": "POKEMON TCG Kolekcinės kortelės LEAGUE BATTLE DECK MEGA LUCARIO",
+      "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-league-battle-deck-mega-lucario-pok10360101",
+      "price": 65.99,
       "currency": "EUR",
       "status": "OutOfStock"
     },
@@ -150,38 +174,6 @@
       "name": "POKEMON TCG Kolekcinės kortelės DECK CHAMP WORLD",
       "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-deck-champ-world-pok10362101",
       "price": 44.99,
-      "currency": "EUR",
-      "status": "OutOfStock"
-    },
-    "POK10444103": {
-      "id": "POK10444103",
-      "name": "POKEMON TCG Kolekcinės kortelės ME06 Delta Reign Checklane",
-      "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-me06-delta-reign-checklane-pok10444103",
-      "price": 13.99,
-      "currency": "EUR",
-      "status": "OutOfStock"
-    },
-    "POK10469101": {
-      "id": "POK10469101",
-      "name": "POKEMON Kolekcinės kortelės „30th Celebration\" Display Collection",
-      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-display-collection-pok10469101",
-      "price": 89.99,
-      "currency": "EUR",
-      "status": "OutOfStock"
-    },
-    "POK10360101": {
-      "id": "POK10360101",
-      "name": "POKEMON TCG Kolekcinės kortelės LEAGUE BATTLE DECK MEGA LUCARIO",
-      "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-league-battle-deck-mega-lucario-pok10360101",
-      "price": 65.99,
-      "currency": "EUR",
-      "status": "OutOfStock"
-    },
-    "POK10389101": {
-      "id": "POK10389101",
-      "name": "POKEMON Kolekcinės kortelės TIN SUMMER EX",
-      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-tin-summer-ex-pok10389101",
-      "price": 47.99,
       "currency": "EUR",
       "status": "OutOfStock"
     },
@@ -233,11 +225,11 @@
       "currency": "EUR",
       "status": "OutOfStock"
     },
-    "POK10421103": {
-      "id": "POK10421103",
-      "name": "POKEMON TCG MEGA EVOLUTION Kolekcinės kortelės Checklane",
-      "url": "https://www.xszaislai.lt/pokemon-tcg-mega-evolution-kolekcines-korteles-checklane-pok10421103",
-      "price": 10.99,
+    "POK10444103": {
+      "id": "POK10444103",
+      "name": "POKEMON TCG Kolekcinės kortelės ME06 Delta Reign Checklane",
+      "url": "https://www.xszaislai.lt/pokemon-tcg-kolekcines-korteles-me06-delta-reign-checklane-pok10444103",
+      "price": 13.99,
       "currency": "EUR",
       "status": "OutOfStock"
     },
@@ -265,11 +257,11 @@
       "currency": "EUR",
       "status": "OutOfStock"
     },
-    "POK10451101": {
-      "id": "POK10451101",
-      "name": "POKEMON Kolekcinės kortelės „30th Celebration“",
-      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-pok10451101",
-      "price": 55.99,
+    "POK10465101": {
+      "id": "POK10465101",
+      "name": "POKEMON Kolekcinės kortelės „30th Celebration“, mini skardinė",
+      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-mini-skardine-pok10465101",
+      "price": 25.99,
       "currency": "EUR",
       "status": "OutOfStock"
     },
@@ -278,6 +270,14 @@
       "name": "POKEMON Kolekcinės kortelės „30th Celebration“, trenerio rinkinys",
       "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-trenerio-rinkinys-pok10447101",
       "price": 109.99,
+      "currency": "EUR",
+      "status": "OutOfStock"
+    },
+    "POK10451101": {
+      "id": "POK10451101",
+      "name": "POKEMON Kolekcinės kortelės „30th Celebration“",
+      "url": "https://www.xszaislai.lt/pokemon-kolekcines-korteles-30th-celebration-pok10451101",
+      "price": 55.99,
       "currency": "EUR",
       "status": "OutOfStock"
     },
